@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { ThemeProvider, CssBaseline } from '@mui/material';
 import { HelmetProvider } from 'react-helmet-async';
+import { Analytics } from '@vercel/analytics/react';
 import { theme } from './theme';
 import Layout from './components/Layout';
 import { Home } from './pages/Home';
@@ -22,6 +23,7 @@ function App() {
             </Route>
           </Routes>
         </BrowserRouter>
+        <Analytics />
       </ThemeProvider>
     </HelmetProvider>
   );
