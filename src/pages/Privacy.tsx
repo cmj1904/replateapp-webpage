@@ -1,4 +1,5 @@
 import { Box, Container, Typography, Card, CardContent, Chip, Divider } from '@mui/material';
+import { Helmet } from 'react-helmet-async';
 
 const sections = [
   {
@@ -76,6 +77,14 @@ const sections = [
 export function Privacy() {
   return (
     <Box sx={{ py: { xs: 4, md: 8 } }}>
+      <Helmet>
+        <title>Privacy Policy - Replate | How We Protect Your Data</title>
+        <meta name="description" content="Learn how Replate protects your personal information. Read our privacy policy covering data collection, AI processing, data sharing, and your privacy rights." />
+        <link rel="canonical" href="https://replateapp.com/privacy" />
+        <meta property="og:title" content="Privacy Policy - Replate" />
+        <meta property="og:description" content="Learn how Replate protects your personal information and handles your data." />
+        <meta property="og:url" content="https://replateapp.com/privacy" />
+      </Helmet>
       <Container maxWidth="md">
         <Chip
           label="Legal"

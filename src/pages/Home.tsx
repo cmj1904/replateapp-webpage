@@ -12,6 +12,7 @@ import {
   ListItemIcon,
   ListItemText,
 } from '@mui/material';
+import { Helmet } from 'react-helmet-async';
 import { FaCheck, FaCamera, FaBook, FaCalendarAlt, FaBoxOpen, FaShoppingCart, FaChartBar } from 'react-icons/fa';
 import { IoLogoApple, IoLogoGooglePlaystore } from 'react-icons/io5';
 
@@ -110,6 +111,14 @@ const showcaseFeatures = [
 export function Home() {
   return (
     <Box>
+      <Helmet>
+        <title>Replate - AI Recipe App | Snap a Photo, Get the Recipe</title>
+        <meta name="description" content="Replate uses AI to identify any dish from a photo and instantly generates a complete recipe. Save your favorites, plan your meals, and manage your pantry. Download free for iOS." />
+        <link rel="canonical" href="https://replateapp.com/" />
+        <meta property="og:title" content="Replate - AI Recipe App | Snap a Photo, Get the Recipe" />
+        <meta property="og:description" content="AI-powered recipe discovery from photos. Snap a photo of any dish and get the complete recipe instantly. Free for iOS." />
+        <meta property="og:url" content="https://replateapp.com/" />
+      </Helmet>
       {/* Hero Section */}
       <Box
         sx={{
