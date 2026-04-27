@@ -1,0 +1,11 @@
+# Replate - robots.txt
+# https://replateapp.com
+
+User-agent: *
+Allow: /
+
+# Block API routes if any
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://replateapp.com/sitemap.xml

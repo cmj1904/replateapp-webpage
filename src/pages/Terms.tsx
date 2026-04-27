@@ -1,4 +1,5 @@
 import { Box, Container, Typography, Card, CardContent, Chip, Divider } from '@mui/material';
+import { Helmet } from 'react-helmet-async';
 
 const sections = [
   {
@@ -71,6 +72,14 @@ const sections = [
 export function Terms() {
   return (
     <Box sx={{ py: { xs: 4, md: 8 } }}>
+      <Helmet>
+        <title>Terms of Service - Replate | User Agreement</title>
+        <meta name="description" content="Read Replate's terms of service. Understand your rights and responsibilities when using our AI-powered recipe discovery app, including subscriptions, user content, and acceptable use." />
+        <link rel="canonical" href="https://replateapp.com/terms" />
+        <meta property="og:title" content="Terms of Service - Replate" />
+        <meta property="og:description" content="Read Replate's terms of service and user agreement." />
+        <meta property="og:url" content="https://replateapp.com/terms" />
+      </Helmet>
       <Container maxWidth="md">
         <Chip
           label="Legal"
